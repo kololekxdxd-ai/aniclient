@@ -1,0 +1,16 @@
+{
+  "required": true,
+  "package": "dev.anticlient.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "GameRendererMixin",
+    "LightTextureMixin",
+    "DebugRendererMixin",
+    "ContainerScreenMixin",
+    "SkyRendererMixin",
+    "FogRendererMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
